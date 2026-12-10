@@ -22,7 +22,7 @@
 // console.log(finalnum)
 
 
-let num = "2";
+let num = "234";
 let finalnum = 0;
 for(let i = 0; i < num.length; i++){
     let count = num.length; 
