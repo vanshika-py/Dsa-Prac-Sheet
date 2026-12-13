@@ -1,4 +1,4 @@
-let arr = [8, 4, 9, 2, 1];
+let arr = [8, 4, 9, 25, 4, 7];
 
 let smallest = arr[0];
 
